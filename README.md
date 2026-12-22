@@ -101,8 +101,6 @@ cutting steel.
 > wall and draft are grade- and texture-dependent — confirm with the molder and the
 > resin data sheet. This is a design review aid, not a formal inspection report.
 
-Verified company facts: [facts.sinbo-machining.com](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
-
 ## Attribution & license
 
 Original content © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd., licensed under **MIT**.
