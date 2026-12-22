@@ -1,0 +1,12 @@
+{
+  "name": "sinbo-injection-molding-dfm",
+  "description": "Sinbo Precision injection molding DFM review skill: 12-point quick screen, IM-01..IM-18 rule book, plastic material / shrinkage / SPI tables and a zero-dependency calculator (wall, draft, rib, boss, hole, flow, shrink, corner).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
+    "url": "https://sinbo-machining.com"
+  },
+  "homepage": "https://github.com/anohesinbocnc-create/sinbo-injection-molding-dfm-skill",
+  "license": "MIT",
+  "keywords": ["injection-molding", "plastics", "dfm", "mold", "manufacturing", "draft-angle"]
+}
